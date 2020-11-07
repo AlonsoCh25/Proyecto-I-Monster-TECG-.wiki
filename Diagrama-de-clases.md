@@ -1,1 +1,1 @@
-# Diagrama de las clases realizadas 
+![Diagrama De Clases ](https://github.com/AlonsoCh25/Proyecto-I-Monster-TECG-/commit/13839fd6e84503d07f137794cbb5e865ab47f6e0)# Diagrama de las clases realizadas 
