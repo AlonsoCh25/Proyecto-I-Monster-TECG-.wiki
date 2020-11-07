@@ -1,1 +1,1 @@
-![Diagrama De Clases ](https://github.com/AlonsoCh25/Proyecto-I-Monster-TECG-/commit/13839fd6e84503d07f137794cbb5e865ab47f6e0)# Diagrama de las clases realizadas 
+https://github.com/AlonsoCh25/Proyecto-I-Monster-TECG-/blob/master/IProyecto_IISemestre2020%20-%20Diagrama%20de%20clases%20UML.png 
